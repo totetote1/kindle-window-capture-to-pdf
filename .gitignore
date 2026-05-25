@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# temporary capture files
+kindle_temp_*/
+*.png
+*.pdf
+
+# editor
+.vscode/
+.idea/
+
+# logs
+*.log
