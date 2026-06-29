@@ -1,4 +1,4 @@
-# Kindle Window Capture to PDF
+# Kindle画面キャプチャPDF化
 
 macOS上のKindleアプリのウィンドウを連続スクリーンショットし、撮影したPNG画像をPDFKitで1つのPDFにまとめるAppleScriptです。
 
